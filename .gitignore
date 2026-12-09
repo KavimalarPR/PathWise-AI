@@ -1,0 +1,38 @@
+﻿# -- Secrets and credentials --------------------------------------------------
+.env
+.env.local
+
+# -- Virtual environments -----------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# -- Python cache -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# -- Streamlit secrets --------------------------------------------------------
+.streamlit/secrets.toml
+
+# -- Byte-compiled / optimised builds -----------------------------------------
+*.egg-info/
+dist/
+build/
+*.egg
+
+# -- OS / editor artefacts ----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# -- Compressed archives ------------------------------------------------------
+*.zip
+*.tar.gz
+*.rar
